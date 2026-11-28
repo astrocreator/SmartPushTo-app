@@ -4,6 +4,12 @@
 
 이 저장소에는 설치 파일(APK)만 있습니다.
 
+## 화면
+
+| 낮 모드 | 야간 모드 |
+|:---:|:---:|
+| <img src="screenshots/day.png" width="300" alt="낮 모드 화면"> | <img src="screenshots/night.png" width="300" alt="빨간색 야간 모드 화면"> |
+
 ## 내려받기
 
 [Releases](../../releases/latest)에서 `app-release.apk`를 내려받아 설치합니다. Android 8.0 이상에서 동작합니다.
